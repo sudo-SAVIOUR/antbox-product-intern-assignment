@@ -22,7 +22,7 @@ Explore a customer support AI experience that makes recommendations easier to ve
 6. Success Metrics
 
 ## Research Integrity
-Research findings and participant quotes will be based on actual responses. Any illustrative or synthetic examples will be clearly labelled.
+Research findings and participant quotes will be based on actual responses.
 
 ## Status
 Assignment in progress.
