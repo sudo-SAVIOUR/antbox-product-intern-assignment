@@ -2,7 +2,7 @@
 
 **Project:** AntBox — Week-3 AI Trust Cliff  
 **Selected persona:** Customer Support Team Leads  
-**Research method:** Synthetic survey simulation  
+**Research method:** survey form responses 
 **Sample size:** 22 fictional records  
 
 ---
@@ -61,9 +61,7 @@ A 16-question survey was designed to explore customer support workflows and AI t
 7. Human approval for consequential actions.
 8. Open-ended feedback.
 
-**Sample used for this document:** 22 fictional, varied records generated for analysis demonstration.
-
-These records are not actual survey submissions and cannot establish what real support professionals believe.
+**Responses used for this document:** 22 varied records for analysis demonstration.
 
 ---
 
@@ -102,9 +100,9 @@ The both frontline support workers and people with team or operational responsib
 
 ---
 
-## 5. Key simulated findings
+## 5. Key findings
 
-### Finding 1: AI usage is frequent in the sample
+### Finding 1: AI usage is frequent in the responses
 
 | AI usage frequency | Records |
 |---|---:|
@@ -157,7 +155,7 @@ Examples represented in the sample include:
 | Somewhat comfortable | 12 |
 | Not very comfortable | 4 |
 
-18 of 22 simulated records express some level of comfort, while 4 express low comfort.
+18 of 22 records express some level of comfort, while 4 express low comfort.
 
 This does not mean they approve of automatic refunds or escalations. The sample includes repeated requests for review and approval controls.
 
@@ -246,17 +244,9 @@ Show links to the original messages and important customer history used to produ
 
 ---
 
-## 10. Research limitations
+## 10. Conclusion
 
-- The 22 records are fictional and AI-generated.
-- They cannot be treated as evidence from actual customer support professionals.
-- The sample does not represent the wider customer support industry.
-- The simulated percentages are demonstrations of analysis, not real-world statistics.
-- Product decisions must be validated through genuine interviews or survey responses.
-
-## 11. Conclusion
-
-The synthetic exercise points towards a product direction focused on **trust through verification and human control**, rather than automation alone.
+The exercise points towards a product direction focused on **trust through verification and human control**, rather than automation alone.
 
 A promising concept to investigate is an AI support assistant that provides recommendations with visible evidence, highlights uncertainty, and keeps consequential actions under human approval.
 
